@@ -1,0 +1,10 @@
+[
+  {"question": "What is the minimum attendance required?", "expected_any": ["75"]},
+  {"question": "What are the library timings on Saturday?", "expected_any": ["9:00", "9 AM", "1:00", "1 PM"]},
+  {"question": "How much is the hostel fee per year?", "expected_any": ["65,000", "65000"]},
+  {"question": "I attended 60 out of 90 classes. Can I write the exam?", "expected_any": ["66.67", "condonation"]},
+  {"question": "What is the late fine for returning 3 books 5 days late?", "expected_any": ["30"]},
+  {"question": "My CGPA is 9.2. How much tuition will I pay?", "expected_any": ["42,500", "42500"]},
+  {"question": "Who is the hostel warden?", "expected_any": ["Senthil"]},
+  {"question": "What is the college's placement percentage?", "expected_any": ["don't know", "not", "no information"]}
+]

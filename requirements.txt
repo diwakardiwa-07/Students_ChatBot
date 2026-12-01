@@ -1,0 +1,34 @@
+# Install everything with:
+#   pip install -r requirements.txt
+# (Same list as pyproject.toml – keep both in sync when you add a package.)
+
+# --- LangChain / LangGraph ---
+langchain>=1.0
+langchain-core
+langchain-ollama
+langchain-huggingface
+langchain-chroma
+langchain-text-splitters
+langgraph
+langgraph-checkpoint-sqlite
+
+# --- Embeddings (Hugging Face BGE) ---
+sentence-transformers
+
+# --- Settings (.env) ---
+pydantic-settings>=2.0
+
+# --- Ingestion + tools ---
+pypdf
+requests
+beautifulsoup4
+
+# --- API ---
+fastapi
+uvicorn[standard]
+
+# --- Testing ---
+pytest>=8
+httpx
+
+
