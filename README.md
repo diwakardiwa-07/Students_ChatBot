@@ -1,4 +1,4 @@
-# Campus Buddy
+# 🎓 Campus Buddy
 
 A domain-specific AI assistant for college students. It answers questions from a student
 handbook using **RAG**, reasons in multiple steps with a **ReAct agent**, calls **tools**
